@@ -6,10 +6,12 @@ Landing page hecha con Vue 3 y Vite.
 
 - `src/App.vue` compone las secciones de la página.
 - `src/components/layout/` contiene el encabezado y el pie de página.
-- `src/components/sections/` contiene las secciones principales.
-- `src/components/cards/` contiene tarjetas reutilizables para contenido repetido.
+- `src/components/sections/` contiene las secciones principales, incluida la guía rápida de juego.
+- `src/components/cards/` contiene tarjetas reutilizables y la galería de cartas destacadas.
 - `src/components/brand/` y `src/components/illustrations/` contienen elementos visuales reutilizables.
-- `src/data/siteContent.js` centraliza los enlaces y el contenido repetido de la landing.
+- `src/data/siteContent.js` centraliza enlaces, productos, precios, envíos y datos de juego.
+- `src/components/sections/ProductsSection.vue` presenta el catálogo, disponibilidad y condiciones de compra conocidas.
+- `src/assets/cards/` guarda las cartas extraídas del reglamento; `src/assets/docs/` contiene el PDF descargable.
 - `src/style.css` conserva los tokens visuales, estilos globales y breakpoints compartidos.
 
 ## Desarrollo local

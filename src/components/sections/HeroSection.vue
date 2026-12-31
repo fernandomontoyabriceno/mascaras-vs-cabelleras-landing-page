@@ -1,6 +1,5 @@
 <script setup>
 import MaskCard from '../illustrations/MaskCard.vue'
-import { facebookUrl } from '../../data/siteContent.js'
 </script>
 
 <template>
@@ -15,26 +14,27 @@ import { facebookUrl } from '../../data/siteContent.js'
           lucha libre mexicana.
         </p>
         <p class="hero-note">
-          Un proyecto independiente en desarrollo. El cuadrilátero apenas empieza a tomar forma.
+          El creador no tiene existencias directas por ahora. Consulta el catálogo y pregunta por
+          reposiciones.
         </p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#proyecto">
-            Descubre el proyecto
+          <a class="button button-primary" href="#productos">
+            Ver productos y precios
             <svg aria-hidden="true" viewBox="0 0 20 20" fill="none">
               <path d="M4 10h12m-5-5 5 5-5 5" />
             </svg>
           </a>
-          <a class="text-link" :href="facebookUrl" target="_blank" rel="noreferrer">
-            Visita nuestra página
+          <a class="text-link" href="#universo">
+            Ver cartas destacadas
           </a>
         </div>
         <div class="development-status">
-          <span class="status-dot"></span>
-          <span>El proyecto está en desarrollo</span>
+          <span class="status-dot status-dot-unavailable"></span>
+          <span>Sin existencias directas por ahora</span>
         </div>
       </div>
 
-      <div class="hero-art" role="img" aria-label="Dos máscaras originales frente a frente">
+      <div class="hero-art" role="img" aria-label="Ilustraciones conceptuales inspiradas en máscaras de lucha">
         <div class="art-orbit art-orbit-one"></div>
         <div class="art-orbit art-orbit-two"></div>
         <div class="art-label art-label-top">El honor se juega en el ring</div>
@@ -47,7 +47,7 @@ import { facebookUrl } from '../../data/siteContent.js'
           <span class="art-label-divider"></span>
           <span>Un mismo ring</span>
         </div>
-        <span class="art-stamp">EN<br />DESARROLLO</span>
+        <span class="art-stamp">NUEVAS<br />CARTAS</span>
       </div>
     </div>
     <a class="scroll-cue" href="#proyecto">

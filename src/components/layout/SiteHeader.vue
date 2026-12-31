@@ -17,7 +17,9 @@ import { facebookUrl } from '../../data/siteContent.js'
 
     <nav class="main-nav" aria-label="Navegación principal">
       <a href="#proyecto">El proyecto</a>
-      <a href="#universo">El universo</a>
+      <a href="#universo">Colección</a>
+      <a href="#productos">Productos</a>
+      <a href="#como-jugar">Cómo jugar</a>
       <a href="#comunidad">Comunidad</a>
     </nav>
 

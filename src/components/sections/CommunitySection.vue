@@ -12,14 +12,14 @@ import { facebookUrl } from '../../data/siteContent.js'
         <BrandMark />
         <span>TE ESPERA</span>
       </div>
-      <p class="eyebrow"><span class="eyebrow-line"></span> Sé parte de la historia</p>
-      <h2>La campana todavía <em>no suena.</em></h2>
+      <p class="eyebrow"><span class="eyebrow-line"></span> Consulta disponibilidad</p>
+      <h2>¿Esperando la <em>reposición?</em></h2>
       <p class="community-copy">
-        Acompáñanos mientras construimos Máscaras vs Cabelleras TCG. Compartiremos avances, ideas y
-        novedades en nuestra página de Facebook.
+        El creador no tiene existencias directas por ahora. Pregunta por próximas reposiciones en
+        Facebook o confirma existencias con Mictlán TCG Store, en Torreón, Coahuila.
       </p>
       <a class="button button-light" :href="facebookUrl" target="_blank" rel="noreferrer">
-        Síguenos en Facebook
+        Preguntar por reposiciones
         <svg aria-hidden="true" viewBox="0 0 20 20" fill="none">
           <path d="M4 10h12m-5-5 5 5-5 5" />
         </svg>
