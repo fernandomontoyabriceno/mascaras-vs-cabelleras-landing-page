@@ -13,13 +13,9 @@ import MaskCard from '../illustrations/MaskCard.vue'
           Un juego de cartas coleccionables inspirado en la pasión, el drama y el espectáculo de la
           lucha libre mexicana.
         </p>
-        <p class="hero-note">
-          El creador no tiene existencias directas por ahora. Consulta el catálogo y pregunta por
-          reposiciones.
-        </p>
         <div class="hero-actions">
           <a class="button button-primary" href="#productos">
-            Ver productos y precios
+            Ver presentaciones
             <svg aria-hidden="true" viewBox="0 0 20 20" fill="none">
               <path d="M4 10h12m-5-5 5 5-5 5" />
             </svg>
@@ -27,10 +23,6 @@ import MaskCard from '../illustrations/MaskCard.vue'
           <a class="text-link" href="#universo">
             Ver cartas destacadas
           </a>
-        </div>
-        <div class="development-status">
-          <span class="status-dot status-dot-unavailable"></span>
-          <span>Sin existencias directas por ahora</span>
         </div>
       </div>
 

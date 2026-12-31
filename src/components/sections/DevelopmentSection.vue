@@ -13,8 +13,9 @@ import { collectionHighlights, featuredCards, rulebookUrl } from '../../data/sit
           <h2>Un catálogo en <em>expansión.</em></h2>
         </div>
         <p class="universe-intro">
-          El catálogo reúne 150 cartas: 102 del juego base y 48 de la primera expansión. Consulta
-          abajo una muestra y los productos que ofrece el creador.
+          El catálogo reúne 150 cartas: 102 del juego base y 48 de la primera expansión. La muestra
+          visual de abajo corresponde al juego base; las cartas de la expansión aún no están
+          incluidas en la galería.
         </p>
       </div>
 
@@ -29,10 +30,10 @@ import { collectionHighlights, featuredCards, rulebookUrl } from '../../data/sit
       <div class="collection-showcase">
         <div class="showcase-heading">
           <div>
-            <p class="eyebrow"><span class="eyebrow-line"></span> Cartas destacadas</p>
-            <h3>Conoce algunas cartas del juego.</h3>
+            <p class="eyebrow"><span class="eyebrow-line"></span> Muestra del juego base</p>
+            <h3>Algunas cartas de la primera fase.</h3>
           </div>
-          <p>Una muestra de los distintos tipos de cartas que construyen cada estrategia.</p>
+          <p>Seis ejemplos de los distintos tipos entre las 102 cartas del juego base.</p>
         </div>
 
         <div class="featured-cards-grid">

@@ -1,9 +1,9 @@
-import amarradoDeCuerdas from '../assets/cards/amarrado-de-cuerdas.jpg'
-import charroBlanco from '../assets/cards/charro-blanco.jpg'
-import cinturonDelCampeon from '../assets/cards/cinturon-del-campeon.jpg'
-import mascaraDeMidas from '../assets/cards/mascara-de-midas.jpg'
-import promotorIracundo from '../assets/cards/promotor-iracundo.jpg'
-import reyDelBeautiful from '../assets/cards/rey-del-beautiful.jpg'
+import amarradoDeCuerdas from '../assets/cards/amarrado-de-cuerdas.png'
+import charroBlanco from '../assets/cards/charro-blanco.png'
+import cinturonDelCampeon from '../assets/cards/cinturon-del-campeon.png'
+import mascaraDeMidas from '../assets/cards/mascara-de-midas.png'
+import promotorIracundo from '../assets/cards/promotor-iracundo.png'
+import reyDelBeautiful from '../assets/cards/rey-del-beautiful.png'
 import rulebookUrl from '../assets/docs/mvc-reglamento-tecnicos.pdf?url'
 
 export const facebookUrl = 'https://www.facebook.com/mascarasvscabellerastcg'
@@ -34,26 +34,26 @@ export const collectionHighlights = [
   {
     number: '01',
     status: '150 cartas',
-    visual: 'art',
-    category: 'Catálogo',
-    title: 'Juego base + expansión',
+    visual: 'game',
+    category: 'Catálogo actual',
+    title: 'Juego base + primera expansión',
     description: '102 cartas del juego base y 48 de la primera expansión.',
   },
   {
     number: '02',
-    status: 'Sin stock',
-    visual: 'people',
-    category: 'Existencias directas',
-    title: 'Reposición pendiente',
-    description: 'El creador no tiene producto disponible para venta directa por el momento.',
+    status: '102 cartas',
+    visual: 'art',
+    category: 'Juego base',
+    title: 'Primera fase',
+    description: 'Las cartas que se muestran en la galería pertenecen a esta colección.',
   },
   {
     number: '03',
-    status: 'En expansión',
-    visual: 'game',
-    category: 'Nuevas cartas',
-    title: 'La colección sigue creciendo',
-    description: 'Nuevas incorporaciones continúan ampliando el universo del TCG.',
+    status: '48 cartas',
+    visual: 'people',
+    category: 'Primera expansión',
+    title: 'Una colección por descubrir',
+    description: 'Las imágenes de esta expansión aún no están incluidas en la galería.',
   },
 ]
 
@@ -61,19 +61,16 @@ export const productOffers = [
   {
     name: 'Estructura de inicio',
     variant: 'Técnico o Rudo',
-    price: '$280 MXN',
     includes: ['51 cartas', '1 reglamento', '1 cuadrilátero (playmat) de papel'],
   },
   {
     name: 'Booster pack',
     variant: 'Técnico o Rudo',
-    price: '$50 MXN',
     includes: ['6 cartas aleatorias'],
   },
   {
     name: 'Booster box',
     variant: '2 cartas Leyenda aseguradas',
-    price: '$900 MXN',
     includes: [
       '20 booster packs',
       '2 cartas de rareza Leyenda aseguradas',
@@ -84,7 +81,6 @@ export const productOffers = [
   {
     name: 'Booster box',
     variant: '4 cartas Leyenda aseguradas',
-    price: '$1,800 MXN',
     includes: [
       '20 booster packs',
       '4 cartas de rareza Leyenda aseguradas',
@@ -94,19 +90,6 @@ export const productOffers = [
   },
 ]
 
-export const shippingOptions = [
-  {
-    name: 'Correos de México',
-    description:
-      '$60 MXN por envío. Gratis en compras desde $500 MXN; promoción exclusiva para México.',
-  },
-  {
-    name: 'DHL',
-    description: 'Próximamente.',
-  },
-]
-
-export const paymentMethod = 'Transferencia bancaria'
 export const retailStore = 'Mictlán TCG Store'
 export const retailStoreUrl = 'https://www.facebook.com/MictlanTCGStore'
 

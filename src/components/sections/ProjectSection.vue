@@ -14,8 +14,7 @@ import { projectHighlights } from '../../data/siteContent.js'
       <div class="project-copy">
         <p>
           Máscaras vs Cabelleras TCG es un juego de cartas coleccionables inspirado en la pasión, el
-          drama y el espectáculo de la lucha libre mexicana. Su creador no cuenta con existencias
-          directas por el momento.
+          drama y el espectáculo de la lucha libre mexicana.
         </p>
         <p>
           El catálogo reúne 150 cartas: 102 del juego base y 48 de la primera expansión. Nuevas
