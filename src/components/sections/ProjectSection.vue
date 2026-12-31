@@ -18,7 +18,8 @@ import { projectHighlights } from '../../data/siteContent.js'
           directas por el momento.
         </p>
         <p>
-          El catálogo supera las 120 cartas y sigue creciendo con nuevas incorporaciones.
+          El catálogo reúne 150 cartas: 102 del juego base y 48 de la primera expansión. Nuevas
+          incorporaciones siguen en desarrollo.
         </p>
         <a class="dark-link" href="#universo">
           Explora la colección

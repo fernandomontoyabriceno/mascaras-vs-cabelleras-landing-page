@@ -33,11 +33,11 @@ export const projectHighlights = [
 export const collectionHighlights = [
   {
     number: '01',
-    status: '120+',
+    status: '150 cartas',
     visual: 'art',
     category: 'Catálogo',
-    title: 'Un universo de cartas',
-    description: 'La colección supera las 120 cartas y sigue creciendo con nuevas incorporaciones.',
+    title: 'Juego base + expansión',
+    description: '102 cartas del juego base y 48 de la primera expansión.',
   },
   {
     number: '02',

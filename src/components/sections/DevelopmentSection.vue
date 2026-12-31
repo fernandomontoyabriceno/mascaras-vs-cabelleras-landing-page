@@ -13,7 +13,7 @@ import { collectionHighlights, featuredCards, rulebookUrl } from '../../data/sit
           <h2>Un catálogo en <em>expansión.</em></h2>
         </div>
         <p class="universe-intro">
-          El catálogo supera las 120 cartas y sigue creciendo con nuevas incorporaciones. Consulta
+          El catálogo reúne 150 cartas: 102 del juego base y 48 de la primera expansión. Consulta
           abajo una muestra y los productos que ofrece el creador.
         </p>
       </div>
